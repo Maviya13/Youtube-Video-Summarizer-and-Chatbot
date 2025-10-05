@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-dotenv
+google-generativeai
+youtube-transcript-api
+pydantic
+Jinja2
+pytube
